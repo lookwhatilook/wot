@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1821"/><stop offset=".55" stop-color="#09131a"/><stop offset="1" stop-color="#101a1d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".86" cy=".04" r=".7">
+      <stop offset="0" stop-color="#3f756e" stop-opacity=".25"/><stop offset="1" stop-color="#3f756e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <rect width="1600" height="920" fill="url(#glow)"/>
+  <path d="M-200 920 1600 -160" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M-105 920 1600 -98" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M-10 920 1600 -36" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M85 920 1600 26" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M180 920 1600 88" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M275 920 1600 150" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M370 920 1600 212" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M465 920 1600 274" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M560 920 1600 336" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M655 920 1600 398" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M750 920 1600 460" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M845 920 1600 522" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M940 920 1600 584" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1035 920 1600 646" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1130 920 1600 708" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1225 920 1600 770" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1320 920 1600 832" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1415 920 1600 894" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1510 920 1600 956" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/><path d="M1605 920 1600 1018" stroke="#8fb0ae" stroke-opacity=".035" stroke-width="1"/>
+  <rect x="112" y="54" width="5" height="72" fill="#e9b15e"/>
+  <text x="138" y="84" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#d6a65a">ARMOR LAB · DEMO LOADING SCREEN</text>
+  <text x="137" y="129" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="43" font-weight="650" fill="#f1f5ef">敌方阵容 · ENEMY TEAM</text>
+  <text x="1488" y="80" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#7d979c">合成示例图片 · 仅用于测试截图识别</text>
+  <text x="1488" y="108" text-anchor="end" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="1.5" fill="#617c7d">RANDOM BATTLE · 15 V 15</text>
+  
+    <g>
+      <rect x="112" y="190" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="190" width="6" height="80" rx="3" fill="#50666e"/>
+      <rect x="144" y="210" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="239" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="229" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">Object 277</text>
+      <text x="226" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_01 · heavy armor · ASIA</text>
+      <rect x="1190" y="216" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="230" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">vehicle ready</text>
+    </g>
+
+    <g>
+      <rect x="112" y="285" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="285" width="6" height="80" rx="3" fill="#50666e"/>
+      <rect x="144" y="305" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="334" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="324" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">Maus</text>
+      <text x="226" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_02 · heavy armor · ASIA</text>
+      <rect x="1190" y="311" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="325" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="331" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">vehicle ready</text>
+    </g>
+
+    <g>
+      <rect x="112" y="380" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="380" width="6" height="80" rx="3" fill="#e9b15e"/>
+      <rect x="144" y="400" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="429" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="419" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">E 100</text>
+      <text x="226" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_03 · heavy armor · ASIA</text>
+      <rect x="1190" y="406" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="420" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">vehicle ready</text>
+    </g>
+
+    <g>
+      <rect x="112" y="475" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="475" width="6" height="80" rx="3" fill="#50666e"/>
+      <rect x="144" y="495" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="524" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="514" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">Type 5 Heavy</text>
+      <text x="226" y="539" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_04 · heavy armor · ASIA</text>
+      <rect x="1190" y="501" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="515" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="521" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">heavy tank</text>
+    </g>
+
+    <g>
+      <rect x="112" y="570" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="570" width="6" height="80" rx="3" fill="#50666e"/>
+      <rect x="144" y="590" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="619" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="609" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">FV4005 Stage II</text>
+      <text x="226" y="634" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_05 · heavy armor · ASIA</text>
+      <rect x="1190" y="596" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="610" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="616" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">vehicle ready</text>
+    </g>
+
+    <g>
+      <rect x="112" y="665" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="665" width="6" height="80" rx="3" fill="#50666e"/>
+      <rect x="144" y="685" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="714" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="704" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">Strv 103B</text>
+      <text x="226" y="729" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_06 · heavy armor · ASIA</text>
+      <rect x="1190" y="691" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="705" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="711" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">tank destroyer</text>
+    </g>
+
+    <g>
+      <rect x="112" y="760" width="1376" height="80" rx="10" fill="#12232c" stroke="#2a414b"/>
+      <rect x="112" y="760" width="6" height="80" rx="3" fill="#50666e"/>
+      <rect x="144" y="780" width="58" height="40" rx="6" fill="#0d1a21" stroke="#4f6870"/>
+      <text x="173" y="809" text-anchor="middle" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#e9c688">X</text>
+      <text x="224" y="799" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="32" font-weight="600" fill="#f2f6f0">Leopard 1</text>
+      <text x="226" y="824" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#7d979c">Player_07 · heavy armor · ASIA</text>
+      <rect x="1190" y="786" width="252" height="28" rx="14" fill="#0b171e" stroke="#233b45"/>
+      <circle cx="1212" cy="800" r="5" fill="#5ddfa8"/>
+      <text x="1227" y="806" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9bb5b2">vehicle ready</text>
+    </g>
+  <text x="112" y="886" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="1.6" fill="#5c777a">SYNTHETIC DEMO IMAGE — NOT A REAL GAME SCREENSHOT</text>
+  <text x="1488" y="886" text-anchor="end" font-family="Bahnschrift, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="1.6" fill="#5c777a">WOT ARMOR LAB · ASIA</text>
+</svg>
